@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or the accompanying note, please cite the following work."
+title: "On the Burning Number and Classical Graph Parameters"
+authors:
+  - family-names: Batsell
+    given-names: Patrick
+  - family-names: Chen
+    given-names: Jesse
+  - family-names: Santhanam
+    given-names: Rahul
+year: 2026
+version: 0.1.0
+date-released: 2026-05-06
+license: MIT
+repository-code: "https://github.com/PatrickBats/BurningNumberConjectures"
+keywords:
+  - graph theory
+  - burning number
+  - domination number
+  - automated conjecturing
+  - graffiti3
